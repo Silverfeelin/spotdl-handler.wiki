@@ -1,5 +1,6 @@
-**Download and unpack a release from the [Releases](https://github.com/Silverfeelin/spotdl-handler/releases) page.  
-The contents must be unpacked to follow the installation steps for your OS.**
+### Wait!
+
+* **Please make sure you have all [prerequistes](https://github.com/Silverfeelin/spotdl-handler/wiki/Prerequisites) installed.**
 
 ## Windows
 
