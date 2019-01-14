@@ -5,7 +5,7 @@
 * [**Spotify-Downloader**](https://github.com/ritiek/spotify-downloader)
   * Installation: [**Windows**](https://github.com/ritiek/spotify-downloader/wiki/Installation#windows), [**Linux**](https://github.com/ritiek/spotify-downloader/wiki/Installation#debian-like-gnulinux--macos), [**macOS**](https://github.com/ritiek/spotify-downloader/wiki/Installation#debian-like-gnulinux--macos)
 
-Please follow the instructions carefully. Here's a few pointers.
+Please follow the instructions **carefully**. Here's a few pointers.
 
 * Install Python 3.x, Python 2.x.
 
@@ -30,7 +30,7 @@ C:\Users\Silver\AppData\Local\Programs\Python\Python37-32\Scripts
 
 ## .NET Core Runtime
 
-> This application is written using .NET Core 2.1. You'll need .NET Core Runtime 2.1 or above.  
+> This application is written for .NET Core 2.1. You'll need .NET Core Runtime 2.1 or above.  
 > The SDK also works if you already have that installed.
 
 * [**Download**](https://dotnet.microsoft.com/download)
