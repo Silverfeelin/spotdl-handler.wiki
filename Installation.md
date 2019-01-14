@@ -47,6 +47,7 @@
 	</array>
 ```
 * Save the file.
+  * Double click the application once to make sure the `spotdl` handler is configured.
 
 ### 3 - Tampermonkey 
 
