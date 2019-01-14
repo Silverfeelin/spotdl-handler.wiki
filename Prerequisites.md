@@ -24,8 +24,10 @@ C:\Users\Silver\AppData\Local\Programs\Python\Python37-32\Scripts
 **macOS**
 
 * After installing Python on macOS, make sure you run `Install Certificates.command` in `Applications/Python`.
-* If you don't have Homebrew to install `ffmpeg`, you can install it with the following command:  
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+* If you don't have Homebrew to install `ffmpeg`, you can install it with the following command:
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 
 ## .NET Core Runtime
