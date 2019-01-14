@@ -2,7 +2,7 @@
 
 * **Please make sure you have all [prerequistes](https://github.com/Silverfeelin/spotdl-handler/wiki/Prerequisites) installed.**
 
-## Windows
+# Windows
 
 ### 1 - Application
 
@@ -19,7 +19,7 @@
 
 * Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
 
-## mac OS
+# mac OS
 
 ### 1 - Application
 
