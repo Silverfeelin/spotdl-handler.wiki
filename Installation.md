@@ -17,3 +17,20 @@ The contents must be unpacked to follow the installation steps for your OS.**
 ### 3 - Tampermonkey
 
 * Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
+
+## mac OS
+
+### 1 - Application
+
+* Move the folder `SpotifyDownloader` to `/Applications/SpotifyDownloader`
+  * The result should look like this: `/Applications/SpotifyDownloader/SpotifyDownloader.dll`.
+* Call the application once to configure it with `dotnet /Applications/SpotifyDownloader/SpotifyDownloader.dll`.
+
+### 2 - Protocol
+
+* Open `applescript-spotdl.scpt` with your Script Editor.
+* <kbd>Export</kbd> the script as an `Application`. The name and location of the application do not matter.
+
+### 3 - Tampermonkey 
+
+* Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
