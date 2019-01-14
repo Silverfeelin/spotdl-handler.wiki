@@ -31,6 +31,22 @@
 
 * Open `applescript-spotdl.scpt` with your Script Editor.
 * <kbd>Export</kbd> the script as an `Application`. The name and location of the application do not matter.
+* In the application contents (right click -> show package contents), open the file `Info.plist` with a text editor.
+* Right above `</dict>` at the end of the file, add the following code:
+```xml
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>spotdl</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>spotdl</string>
+			</array>
+		</dict>
+	</array>
+```
+* Save the file.
 
 ### 3 - Tampermonkey 
 
