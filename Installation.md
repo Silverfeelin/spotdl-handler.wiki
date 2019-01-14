@@ -19,7 +19,7 @@
 
 * Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
 
-# mac OS
+# macOS
 
 ### 1 - Application
 
