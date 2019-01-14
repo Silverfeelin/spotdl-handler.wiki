@@ -1,4 +1,4 @@
-## Spotify-Downloader
+## 1 - Spotify-Downloader
 
 > This application calls `spotdl` to download the songs.
 
@@ -30,14 +30,14 @@ C:\Users\Silver\AppData\Local\Programs\Python\Python37-32\Scripts
 ```
 
 
-## .NET Core Runtime
+## 2 - .NET Core Runtime
 
 > This application is written for .NET Core 2.1. You'll need .NET Core Runtime 2.1 or above.  
 > The SDK also works if you already have that installed.
 
 * [**Download**](https://dotnet.microsoft.com/download)
 
-## Tampermonkey 
+## 3 - Tampermonkey 
 
 > Tampermonkey is used to add a download button to tracks, albums and playlists on the Spotify website.
 
