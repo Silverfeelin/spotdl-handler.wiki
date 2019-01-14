@@ -1,0 +1,19 @@
+**Download and unpack a release from the [Releases](https://github.com/Silverfeelin/spotdl-handler/releases) page.  
+The contents must be unpacked to follow the installation steps for your OS.**
+
+## Windows
+
+### 1 - Application
+
+* Move the folder `SpotifyDownloader` somewhere safe.
+  * When updating from an older version, don't overwrite `appsettings.user.json`.
+* Run `configure.bat` in the `SpotifyDownloader` folder once to configure the application.
+
+### 2 - Protocol
+
+* Run `regedit-install.bat` as administrator.
+* Enter the full path to your `SpotifyDownloader.dll`. It is located in the `SpotifyDownloader` folder.
+
+### 3 - Tampermonkey
+
+* Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
