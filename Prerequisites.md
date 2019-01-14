@@ -7,7 +7,7 @@
 
 Please follow the instructions **carefully**. Here's a few pointers.
 
-* Install Python 3.x, Python 2.x.
+* Install Python 3.x, not Python 2.x.
 
 **Windows**
 
