@@ -31,7 +31,13 @@
 
 * Open `applescript-spotdl.scpt` with your Script Editor.
 * <kbd>Export</kbd> the script as an `Application`. The name and location of the application do not matter.
-* In the application contents (right click -> show package contents), open the file `Info.plist` with a text editor.
+
+![](https://i.imgur.com/NP342GG.png)
+
+* In the application contents, open the file `Contents/Info.plist` with a text editor.
+
+![](https://i.imgur.com/YOEefr4.png)
+
 * Right above `</dict>` at the end of the file, add the following code:
 ```xml
 	<key>CFBundleURLTypes</key>
@@ -47,7 +53,10 @@
 	</array>
 ```
 * Save the file.
-* Double click the application once to make sure the `spotdl` handler is configured.
+* Double click the application once to make sure `spotdl` is configured.
+* You can verify the application works by running `open spotdl:SPOTIFYURL` in a Terminal.
+
+> If anyone can supply me with English variations of the macOS images, please submit an issue.
 
 ### 3 - Tampermonkey 
 
