@@ -4,6 +4,12 @@
 
 # Windows
 
+* Run the installer and follow all steps.
+* The Tampermonkey script is opened in your browser. Please install (or update) the script.
+
+#### Old manual method:
+<details>
+
 ### 1 - Application
 
 * Move the folder `SpotifyDownloader` somewhere safe.
@@ -18,6 +24,7 @@
 ### 3 - Tampermonkey
 
 * Install [Spotify Web - Download](https://greasyfork.org/en/scripts/376669-spotify-web-download).
+</details>
 
 # macOS
 
