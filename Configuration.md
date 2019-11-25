@@ -22,3 +22,7 @@ You can define various options in the `appsettings.user.json` file. This file ca
 | `manual` | `boolean` | If `true`, you can manually pick a song number from a list of results. Use this if you're getting the wrong song. |
 | `logLevel` | `string` | `INFO`, `WARNING`, `ERROR`, `DEBUG`. Set log verbosity to find (or surpress) any issues. |
 | `overwrite` | `string` | `force`, `skip`, `prompt`. Always overwrite, skip existing songs or prompt per song.<br/>When prompted, enter `y/n` to overwrite or skip respectively. |
+
+#### Additional options
+
+* Set `keepOpen` to `true` in the **root** of the configuration to keep the terminal open after the program exits. This may be useful if you're encountering an error and want to copy the information.
